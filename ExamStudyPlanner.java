@@ -2,7 +2,7 @@ import java.time.LocalDate;                 // For handling dates
 import java.time.temporal.ChronoUnit;      // For calculating days between dates
 import java.util.*;                        // For Scanner, List, ArrayList
 
-public class StudyPlanner {
+public class ExamStudyPlanner {
 
     public static void main(String[] args) {
 
